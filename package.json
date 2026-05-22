@@ -13,6 +13,7 @@
     "express": "latest",
     "pino": "latest",
     "qrcode-terminal": "latest",
-    "socket.io": "latest"
+    "socket.io": "latest",
+    "readline-sync": "^1.4.10"
   }
 }

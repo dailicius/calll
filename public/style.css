@@ -1,0 +1,163 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#f8fafc;
+  background-image:
+  linear-gradient(#e5e7eb 1px, transparent 1px),
+  linear-gradient(90deg,#e5e7eb 1px, transparent 1px);
+
+  background-size:70px 70px;
+  color:#111827;
+}
+
+header{
+  height:110px;
+  background:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 30px;
+  border-bottom:1px solid #ddd;
+}
+
+.logo-box{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.logo-box h1{
+  font-size:32px;
+}
+
+.logo-box span{
+  background:#e5eaf1;
+  padding:12px 18px;
+  border-radius:8px;
+  font-weight:bold;
+  letter-spacing:3px;
+}
+
+.logout-btn{
+  padding:15px 25px;
+  border:3px solid #111827;
+  border-radius:10px;
+  background:white;
+  font-size:22px;
+  font-weight:bold;
+}
+
+main{
+  padding:35px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.card{
+  background:white;
+  border-radius:14px;
+  padding:35px;
+  min-height:220px;
+  border:1px solid #ddd;
+}
+
+.card p{
+  color:#7b8794;
+  line-height:1.7;
+  font-weight:bold;
+  font-size:20px;
+}
+
+.card h2{
+  margin-top:50px;
+  font-size:42px;
+}
+
+.online{
+  color:#10b981;
+}
+
+.add-btn{
+  margin-top:40px;
+  margin-bottom:30px;
+  padding:18px 25px;
+  background:#111827;
+  color:white;
+  border:none;
+  border-radius:10px;
+  font-size:22px;
+  font-weight:bold;
+}
+
+.form-box{
+  background:white;
+  border-radius:14px;
+  padding:45px;
+  border:1px solid #ddd;
+}
+
+.form-box h2{
+  font-size:34px;
+}
+
+.form-box hr{
+  margin:25px 0;
+}
+
+.form-box label{
+  display:block;
+  margin-bottom:15px;
+  color:#6b7280;
+  font-size:18px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+
+.form-box input{
+  width:100%;
+  padding:22px;
+  border:3px solid #111827;
+  border-radius:10px;
+  font-size:24px;
+}
+
+#save{
+  width:100%;
+  margin-top:30px;
+  padding:22px;
+  border:none;
+  border-radius:10px;
+  background:#facc15;
+  font-size:24px;
+  font-weight:bold;
+}
+
+#msg{
+  margin-top:20px;
+  font-weight:bold;
+}
+
+footer{
+  margin-top:50px;
+  text-align:center;
+  background:white;
+  padding:40px;
+  border-top:1px solid #ddd;
+  color:#6b7280;
+  font-size:22px;
+}
+
+footer p{
+  margin-top:15px;
+  color:#b5bcc7;
+  font-family:monospace;
+}

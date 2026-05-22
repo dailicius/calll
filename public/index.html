@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shota Security</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo-box">
+      <h1>Shota Security</h1>
+      <span>USER</span>
+    </div>
+
+    <button class="logout-btn">
+      Logout
+    </button>
+
+  </header>
+
+  <main>
+
+    <section class="cards">
+
+      <div class="card">
+        <p>TOTAL<br>ENTRI</p>
+        <h2 id="total">0</h2>
+      </div>
+
+      <div class="card">
+        <p>STATUS<br>SERVER</p>
+        <h2 id="status" class="online">
+          Offline
+        </h2>
+      </div>
+
+      <div class="card">
+        <p>ROLE</p>
+        <h2>Users</h2>
+      </div>
+
+    </section>
+
+    <button class="add-btn">
+      Add numbers
+    </button>
+
+    <section class="form-box">
+
+      <h2>ADD DATABASE NUMBER</h2>
+
+      <hr>
+
+      <label>
+        NOMOR TELEPON (FORMAT: 62XXX)
+      </label>
+
+      <input
+        type="text"
+        id="number"
+        placeholder="Contoh: 628123456789"
+      >
+
+      <button id="save">
+        Save
+      </button>
+
+      <p id="msg"></p>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    © 2026 <b>Shota Security System.</b>
+    All rights reserved.
+
+    <br><br>
+
+    Developed by <b>@jarroffc2</b> · <b>store_jarr</b>
+
+    <p>
+      v3.0.0 · Simpel website with javascript.
+    </p>
+
+  </footer>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
